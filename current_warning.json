@@ -1,0 +1,14 @@
+{
+    "system_name": "Financial Weather Early-Warning System",
+    "latest_observation_date": "2026-10-23",
+    "primary_target": "NFCI",
+    "current_alert_level": "GREEN",
+    "alert_color": "#2ca02c",
+    "leading_stress_driver": "Funding_Liquidity",
+    "driver_share_pct": 28.35,
+    "attribution_persistence_weeks": 24,
+    "attribution_stability_score": 100.0,
+    "decision_rationale": "Normal financial conditions (-0.44). No elevated systemic risk detected.",
+    "recommended_action": "Normal monitoring; no action required.",
+    "disclaimer": "These alerts are analytical decision-support signals, not financial advice or automated risk decisions."
+}
